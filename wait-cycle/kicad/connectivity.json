@@ -1,0 +1,189 @@
+{
+  "author": "jayis1",
+  "components": [
+    {
+      "ref": "J1",
+      "value": "GROUND_ONLY",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 20,
+      "y": 20,
+      "nets": [
+        "GND",
+        "GND"
+      ],
+      "uuid": "9a233d49-d7c2-57b7-9c8e-3c23892fa0e5"
+    },
+    {
+      "ref": "J2",
+      "value": "A0_A1_A2_A3",
+      "symbol": "Conn_4",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "x": 20,
+      "y": 35,
+      "nets": [
+        "HOLD_A",
+        "HOLD_B",
+        "WAIT_A",
+        "WAIT_B"
+      ],
+      "uuid": "81447f71-20ff-5eaa-9251-b1095532fee1"
+    },
+    {
+      "ref": "R1",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 35,
+      "nets": [
+        "GND",
+        "HOLD_A"
+      ],
+      "uuid": "09fb983b-7e90-5bca-860f-a58bba9505fd"
+    },
+    {
+      "ref": "R2",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 35,
+      "nets": [
+        "HOLD_A",
+        "HOLD_A_IN"
+      ],
+      "uuid": "e37577e5-4d84-54bf-a081-f0bf702cfba6"
+    },
+    {
+      "ref": "J3",
+      "value": "HOLD_A_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 35,
+      "nets": [
+        "HOLD_A_IN",
+        "GND"
+      ],
+      "uuid": "3db61f01-6a1f-5917-bcc8-7901ca69ba10"
+    },
+    {
+      "ref": "R3",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 47,
+      "nets": [
+        "GND",
+        "HOLD_B"
+      ],
+      "uuid": "e774b88e-5475-5eb7-89e6-46c3f30984ab"
+    },
+    {
+      "ref": "R4",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 47,
+      "nets": [
+        "HOLD_B",
+        "HOLD_B_IN"
+      ],
+      "uuid": "e01befb3-7d3b-512e-9b43-d98e1067d25b"
+    },
+    {
+      "ref": "J4",
+      "value": "HOLD_B_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 47,
+      "nets": [
+        "HOLD_B_IN",
+        "GND"
+      ],
+      "uuid": "051715d7-d65d-56c7-9a6e-49ae399b9ef8"
+    },
+    {
+      "ref": "R5",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 59,
+      "nets": [
+        "GND",
+        "WAIT_A"
+      ],
+      "uuid": "5173011e-6cbc-59a8-8629-427a2a1e4c35"
+    },
+    {
+      "ref": "R6",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 59,
+      "nets": [
+        "WAIT_A",
+        "WAIT_A_IN"
+      ],
+      "uuid": "e7fb29ba-3a37-5f27-b550-7c4a91408f28"
+    },
+    {
+      "ref": "J5",
+      "value": "WAIT_A_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 59,
+      "nets": [
+        "WAIT_A_IN",
+        "GND"
+      ],
+      "uuid": "84e1d1e0-4b83-599e-9d7e-e51696e889c0"
+    },
+    {
+      "ref": "R7",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 71,
+      "nets": [
+        "GND",
+        "WAIT_B"
+      ],
+      "uuid": "bbdf314a-588c-573d-ba6b-278d49a45cb5"
+    },
+    {
+      "ref": "R8",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 71,
+      "nets": [
+        "WAIT_B",
+        "WAIT_B_IN"
+      ],
+      "uuid": "b88d99c1-f3ad-5530-a4be-a3130bb82047"
+    },
+    {
+      "ref": "J6",
+      "value": "WAIT_B_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 71,
+      "nets": [
+        "WAIT_B_IN",
+        "GND"
+      ],
+      "uuid": "c5ab7480-4e03-50a4-bb98-647410e23697"
+    }
+  ]
+}
