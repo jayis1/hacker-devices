@@ -1,0 +1,189 @@
+{
+  "author": "jayis1",
+  "components": [
+    {
+      "ref": "J1",
+      "value": "GROUND_ONLY",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 20,
+      "y": 20,
+      "nets": [
+        "GND",
+        "GND"
+      ],
+      "uuid": "912727ba-ac98-57e6-b196-94678ddfb157"
+    },
+    {
+      "ref": "J2",
+      "value": "A0_A1_A2_A3",
+      "symbol": "Conn_4",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "x": 20,
+      "y": 35,
+      "nets": [
+        "PENDING_W",
+        "OWNER_W",
+        "READER_0",
+        "READER_1"
+      ],
+      "uuid": "5e697d10-1b34-5362-9d17-47b372004a47"
+    },
+    {
+      "ref": "R1",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 35,
+      "nets": [
+        "GND",
+        "PENDING_W"
+      ],
+      "uuid": "c0c49acf-882c-50ec-8c66-477f83f33aa8"
+    },
+    {
+      "ref": "R2",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 35,
+      "nets": [
+        "PENDING_W",
+        "PENDING_W_IN"
+      ],
+      "uuid": "15dac5c4-e495-5163-96f5-26a3940fe942"
+    },
+    {
+      "ref": "J3",
+      "value": "PENDING_W_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 35,
+      "nets": [
+        "PENDING_W_IN",
+        "GND"
+      ],
+      "uuid": "e9573411-1f10-52d6-a745-cadc263f62d2"
+    },
+    {
+      "ref": "R3",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 47,
+      "nets": [
+        "GND",
+        "OWNER_W"
+      ],
+      "uuid": "9a300d1a-aec5-54a8-bc0f-44f68d88ff40"
+    },
+    {
+      "ref": "R4",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 47,
+      "nets": [
+        "OWNER_W",
+        "OWNER_W_IN"
+      ],
+      "uuid": "09063363-a2d0-5880-becd-3d01436ae58b"
+    },
+    {
+      "ref": "J4",
+      "value": "OWNER_W_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 47,
+      "nets": [
+        "OWNER_W_IN",
+        "GND"
+      ],
+      "uuid": "9a87a6cf-35c9-5c67-8418-8a10d34272d8"
+    },
+    {
+      "ref": "R5",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 59,
+      "nets": [
+        "GND",
+        "READER_0"
+      ],
+      "uuid": "df92c39d-6811-50e0-beaf-925d541dd5a6"
+    },
+    {
+      "ref": "R6",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 59,
+      "nets": [
+        "READER_0",
+        "READER_0_IN"
+      ],
+      "uuid": "1ef2f999-ae6d-583f-8ac2-6f67fc01ad48"
+    },
+    {
+      "ref": "J5",
+      "value": "READER_0_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 59,
+      "nets": [
+        "READER_0_IN",
+        "GND"
+      ],
+      "uuid": "a2b01975-4457-5498-a4d5-f4ca8874904e"
+    },
+    {
+      "ref": "R7",
+      "value": "100k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 30,
+      "y": 71,
+      "nets": [
+        "GND",
+        "READER_1"
+      ],
+      "uuid": "e236bcbb-3613-5ff1-99d4-1efd55ab6c96"
+    },
+    {
+      "ref": "R8",
+      "value": "1k",
+      "symbol": "R",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "x": 45,
+      "y": 71,
+      "nets": [
+        "READER_1",
+        "READER_1_IN"
+      ],
+      "uuid": "7deff093-aab9-5329-bcfb-5d8e53eca24f"
+    },
+    {
+      "ref": "J6",
+      "value": "READER_1_IN",
+      "symbol": "Conn_2",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "x": 65,
+      "y": 71,
+      "nets": [
+        "READER_1_IN",
+        "GND"
+      ],
+      "uuid": "ca3965b0-0311-5de3-a9a7-f650a0df0a27"
+    }
+  ]
+}
